@@ -1,9 +1,11 @@
 .canvas {
     flex: 1;
-    background-color: #eaf2fb;
+    background-color: #F6F7FC;
     padding-bottom: 4rem;
+    /* el scroll sale solo aquí, header y sidebar está nquietos*/
+    overflow-y: auto;
 }
 
 .oscuro .canvas {
-    background-color: #161d29;
+    background-color: #14152A;
 }

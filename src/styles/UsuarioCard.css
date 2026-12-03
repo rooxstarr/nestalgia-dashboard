@@ -1,0 +1,80 @@
+.tarjetaUsuario {
+    width: 16rem;
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    border: 0.2rem solid #4F72BD;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+}
+
+.tarjetaUsuario:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+    background-color: #DCE6F7;
+    border-color: #6B5BB5;
+}
+
+.tarjetaUsuario:hover img {
+    border-color: #6B5BB5;
+    transition: all 0.3s ease-in-out;
+}
+
+.tarjetaUsuario h3 {
+    color: #2F4E8C;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.1rem solid #E2E4EF;
+    transition: all 0.3s ease-in-out;
+}
+
+.tarjetaUsuario:hover h3 {
+    border-bottom-color: #A9B8E0;
+}
+
+.tarjetaUsuario .textito {
+    font-size: 0.9rem;
+    font-style: italic;
+    color: #5E6382;
+}
+
+.tarjetaUsuario img {
+    width: 8rem;
+    height: 8rem;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 0.2rem solid #DCE6F7;
+    transition: all 0.3s ease-in-out;
+}
+
+.arroba {
+    color: #6B5BB5;
+    font-weight: 600;
+    display: inline-block;
+    background-color: #F1EEFA;
+    padding: 0.2rem 0.8rem;
+    border-radius: 90rem;
+}
+
+.oscuro .tarjetaUsuario {
+    background-color: #26305A;
+    color: #ECEDF7;
+}
+
+.oscuro .tarjetaUsuario h3 {
+    color: #B9CDF3;
+    border-bottom-color: #3A4370;
+}
+
+.oscuro .tarjetaUsuario .textito {
+    color: #A6A9C6;
+}
+
+.oscuro .tarjetaUsuario img {
+    border-color: #26305A;
+}
+
+.oscuro .arroba {
+    background-color: #1A2347;
+    color: #B9CDF3;
+}

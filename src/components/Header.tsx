@@ -1,14 +1,19 @@
 import "../styles/Header.css";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 function Header() {
 
     // esto me guarda la hora actual como texto
     const [hora, setHora] = useState(() => new Date().toLocaleTimeString());
 
-    setInterval(() => {
-        setHora(new Date().toLocaleTimeString());
-    }, 1000);
+    useEffect(() => {
+        const reloj = setInterval(() => {
+            setHora(new Date().toLocaleTimeString());
+        }, 1000);
+
+        // si el header desaparece paro el reloj
+        return () => clearInterval(reloj);
+    }, [])
 
 
     return (
@@ -19,7 +24,7 @@ function Header() {
                 {/* aquí agrupo el nombre y la frasecilla una debajo de la otra */}
                 <div>
                     <h1>Nestalgia</h1>
-                    <p className="eslogan">Tu nido lector: construye el hábito, página a página</p>
+                    <p className="eslogan">Panel de administración · Libros, autores y usuarios</p>
                 </div>
             </div>
             {/* esto me pinta la variable hora */}

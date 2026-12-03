@@ -1,5 +1,6 @@
 import "../styles/Sidebar.css";
 import { useTemaStore } from "../store/useTemaStore";
+import { Moon, Sun } from "lucide-react";
 
 // una función que recibe el nombre de la sección y no devuelve nada
 interface Props {
@@ -14,12 +15,13 @@ function Sidebar({ setSeccion }: Props) {
     return (
         <div className="sidebar">
             {/* cuando hagan clic en este botón, ejecuta setSeccion('Personal') */}
-            <button onClick={() => setSeccion("Personal")}>Personal</button>
-            <button onClick={() => setSeccion("Inventario")}>Inventario</button>
-            <button onClick={() => setSeccion("Incidencias")}>Incidencias</button>
+            <button onClick={() => setSeccion("Libros")}>Libros</button>
+            <button onClick={() => setSeccion("Autores")}>Autores</button>
+            <button onClick={() => setSeccion("Usuarios")}>Usuarios</button>
 
-            <button className="boton-tema" onClick={() => cambiarTema()}>
-                {tema === "claro" ? "Modo oscuro" : "Modo claro"}
+            {/* solo el icono; el title es el texto que sale al pasar el ratón, para que se sepa qué hace */}
+            <button className="boton-tema" title={tema === "claro" ? "Cambiar a modo oscuro" : "Cambiar a modo claro"} onClick={() => cambiarTema()}>
+                {tema === "claro" ? <Moon /> : <Sun />}
             </button>
         </div>
     )

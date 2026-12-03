@@ -1,0 +1,86 @@
+/* ficha horizontal: círculo a la izquierda y datos a la derecha */
+.tarjetaAutor {
+    width: 26rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+    padding: 1.5rem 2rem;
+    border: 0.2rem solid #4F72BD;
+    transition: all 0.3s ease-in-out;
+}
+
+.tarjetaAutor:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+    background-color: #DCE6F7;
+    border-color: #6B5BB5;
+}
+
+/* el círculo lila con las iniciales */
+.iniciales {
+    width: 5rem;
+    height: 5rem;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #F1EEFA;
+    color: #6B5BB5;
+    font-size: 1.6rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.datosAutor h3 {
+    color: #2F4E8C;
+    margin: 0 0 0.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.1rem solid #E2E4EF;
+}
+
+.datosAutor p {
+    margin: 0.3rem 0;
+    font-size: 0.9rem;
+}
+
+.nacimiento {
+    color: #5E6382;
+    font-style: italic;
+}
+
+.obras {
+    color: #6B5BB5;
+    font-weight: 600;
+}
+
+.conocida span {
+    font-weight: 600;
+    color: #2F4E8C;
+}
+
+.oscuro .tarjetaAutor {
+    background-color: #26305A;
+    color: #ECEDF7;
+}
+
+.oscuro .iniciales {
+    background-color: #1A2347;
+    color: #B9CDF3;
+}
+
+.oscuro .datosAutor h3 {
+    color: #B9CDF3;
+    border-bottom-color: #3A4370;
+}
+
+.oscuro .nacimiento {
+    color: #A6A9C6;
+}
+
+.oscuro .obras,
+.oscuro .conocida span {
+    color: #B7A9F0;
+}

@@ -1,6 +1,6 @@
 .sidebar {
     width: 15rem;
-    background-color: #c3dcfb;
+    background-color: #B9CDF3;
     display: flex;
     flex-direction: column;
     padding: 2rem;
@@ -10,37 +10,73 @@
 /* aquí tengo que indicar que el botón es de sidebar porque en react todos los css se juntan
 y se aplican a toda la app aunque cada uno lo importe un componente */
 .sidebar button {
-    background-color: #f5f7fc;
+    background-color: #FFFFFF;
     border: none;
     border-radius: 1rem;
     padding: 1rem;
     font-family: "Poppins";
     cursor: pointer;
     font-weight: 600;
-    color: #415d84;
+    color: #4F72BD;
     transition: all 0.3s ease-in-out;
 }
 
 .sidebar button:hover {
-    background-color: #415d84;
+    background-color: #4F72BD;
     color: white;
     padding: 1.4rem;
 }
 
-.boton-tema {
-    margin-top: auto;
+/* botón del tema: un círculo solo con el icono, flotando abajo a la derecha de la ventana */
+.sidebar .boton-tema {
+    position: fixed;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    width: 3.5rem;
+    height: 3.5rem;
+    padding: 0;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #4F72BD;
+    color: white;
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.2);
+}
+
+.sidebar .boton-tema:hover {
+    padding: 0;
+    background-color: #6B5BB5;
+    color: white;
+    transform: scale(1.1);
+}
+
+.boton-tema svg {
+    width: 1.5rem;
+    height: 1.5rem;
 }
 
 .oscuro .sidebar {
-    background-color: #222c3d;
+    background-color: #1E2038;
 }
 
 .oscuro .sidebar button {
-    background-color: #415d84;
-    color: #f5f7fc;
+    background-color: #26305A;
+    color: #ECEDF7;
 }
 
 .oscuro .sidebar button:hover {
-    background-color: #c3dcfb;
-    color: #1c2536;
+    background-color: #8FAEE8;
+    color: #14152A;
+}
+
+/* el botón del tema en modo oscuro */
+.oscuro .sidebar .boton-tema {
+    background-color: #8FAEE8;
+    color: #14152A;
+}
+
+.oscuro .sidebar .boton-tema:hover {
+    background-color: #B7A9F0;
+    color: #14152A;
 }

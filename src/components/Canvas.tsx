@@ -1,7 +1,7 @@
 import "../styles/Canvas.css";
-import Incidencias from "../views/Incidencias";
-import Inventario from "../views/Inventario";
-import Personal from "../views/Personal";
+import Autores from "../views/Autores";
+import Libros from "../views/Libros";
+import Usuarios from "../views/Usuarios";
 
 // canvas necesita recibir una sección que puede ser un texto o nada
 interface Props {
@@ -12,9 +12,9 @@ interface Props {
 function Canvas({ seccion }: Props) {
     return (
         <div className="canvas">
-            {seccion === "Personal" && <Personal />}
-            {seccion === "Inventario" && <Inventario />}
-            {seccion === "Incidencias" && <Incidencias />}
+            {seccion === "Libros" && <Libros />}
+            {seccion === "Autores" && <Autores />}
+            {seccion === "Usuarios" && <Usuarios />}
         </div>
     )
 }

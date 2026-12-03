@@ -1,5 +1,5 @@
 .header {
-    background-color: #415d84;
+    background-color: #4F72BD;
     color: white;
     display: flex;
     justify-content: space-between;
@@ -23,23 +23,23 @@
     font-size: 1.3rem;
     margin-right: 5rem;
     padding: 1.4rem;
-    background-color: #eaf2fb;
-    color: #415d84;
+    background-color: #F6F7FC;
+    color: #4F72BD;
     border-radius: 1.2rem;
     font-weight: 600;
 }
 
 .eslogan {
     font-size: 0.9rem;
-    opacity: 0.4;
+    opacity: 0.6;
     font-style: italic;
 }
 
 .oscuro .header {
-    background-color: #1c2536;
+    background-color: #26305A;
 }
 
 .oscuro .hora {
-    background-color: #2a3447;
-    color: #c3dcfb;
+    background-color: #1E2038;
+    color: #B9CDF3;
 }

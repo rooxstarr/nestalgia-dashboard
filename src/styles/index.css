@@ -14,4 +14,24 @@ body {
 .principal {
     display: flex;
     flex: 1;
+    min-height: 0;
+    /*para que no se estire con el contenido y se quede del alto de la pantalla*/
 }
+
+.mensaje-carga {
+    color: #5E6382;
+    font-style: italic;
+}
+
+.oscuro .mensaje-carga {
+    color: #A6A9C6;
+}
+
+.barrita-busqueda {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    margin-bottom: 2rem;
+}
+

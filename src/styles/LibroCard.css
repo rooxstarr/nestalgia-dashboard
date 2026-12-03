@@ -1,0 +1,81 @@
+.tarjetaLibro {
+    width: 16rem;
+    background-color: white;
+    border-radius: 1rem;
+    box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    border: 0.2rem solid #4F72BD;
+    transition: all 0.3s ease-in-out;
+}
+
+.tarjetaLibro:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.12);
+    background-color: #DCE6F7;
+    border-color: #6B5BB5;
+}
+
+/* portada centrada y sin deformarse */
+.tarjetaLibro img {
+    display: block;
+    margin: 0 auto 1rem;
+    height: 12rem;
+    object-fit: contain;
+    border-radius: 0.5rem;
+}
+
+.tarjetaLibro h3 {
+    color: #2F4E8C;
+    padding-bottom: 0.5rem;
+    border-bottom: 0.1rem solid #E2E4EF;
+}
+
+.tarjetaLibro .autor {
+    color: #5E6382;
+    font-style: italic;
+    font-size: 0.9rem;
+}
+
+/* el género como etiqueta lila, igual que la @ de usuarios */
+.tarjetaLibro .genero {
+    display: inline-block;
+    background-color: #F1EEFA;
+    color: #6B5BB5;
+    font-weight: 600;
+    font-size: 0.8rem;
+    padding: 0.2rem 0.8rem;
+    border-radius: 90rem;
+}
+
+/* la sinopsis cortada a 4 líneas para que las tarjetas no sean enormes */
+.tarjetaLibro .sinopsis {
+    font-size: 0.85rem;
+    color: #22243A;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.oscuro .tarjetaLibro {
+    background-color: #26305A;
+    color: #ECEDF7;
+}
+
+.oscuro .tarjetaLibro h3 {
+    color: #B9CDF3;
+    border-bottom-color: #3A4370;
+}
+
+.oscuro .tarjetaLibro .autor {
+    color: #A6A9C6;
+}
+
+.oscuro .tarjetaLibro .genero {
+    background-color: #1A2347;
+    color: #B9CDF3;
+}
+
+.oscuro .tarjetaLibro .sinopsis {
+    color: #ECEDF7;
+}

@@ -1,26 +1,28 @@
 .empleados {
     display: flex;
     flex-wrap: wrap;
-    gap: 1rem;
-    gap: 5rem;
+    justify-content: center;
+    gap: 2.5rem;
     margin-top: 3rem;
 }
 
 .personal h2 {
     margin-top: 2.3rem;
-    color: #415d84;
+    color: #4F72BD;
 }
 
 .personal {
     margin-left: 4rem;
+    margin-right: 4rem
 }
 
 .buscador {
     display: flex;
+    align-items: center;
     gap: 0.5rem;
     width: 18rem;
     padding: 0.6rem 1rem;
-    border: 0.15rem solid #a0cafb;
+    border: 0.15rem solid #DCE6F7;
     border-radius: 90rem;
     background-color: white;
 }
@@ -34,11 +36,11 @@
 }
 
 .buscador:focus-within {
-    border-color: #415d84;
+    border-color: #4F72BD;
 }
 
 .personal button {
-    background-color: #415d84;
+    background-color: #4F72BD;
     color: white;
     border: none;
     border-radius: 90rem;
@@ -46,10 +48,29 @@
     font-family: Poppins;
     font-weight: 550;
     cursor: pointer;
-    margin-top: 1rem;
     transition: all 0.3s ease-in-out;
 }
 
 .personal button:hover {
-    background-color: #2f4566;
+    background-color: #2F4E8C;
+}
+
+.subtitulo {
+    color: #5E6382;
+    font-size: 0.9rem;
+    margin-top: -0.5rem;
+}
+
+.oscuro .subtitulo {
+    color: #A6A9C6;
+}
+
+.sin-resultados {
+    color: #B24A63;
+    font-style: italic;
+    margin-top: 2rem;
+}
+
+.oscuro .sin-resultados {
+    color: #E58BA0;
 }
