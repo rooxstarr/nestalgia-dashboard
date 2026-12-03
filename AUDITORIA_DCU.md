@@ -5,8 +5,6 @@
 ### 1.1. Temática elegida
 El dashboard se ha reorientado como **panel de administración de Nestalgia**, la plataforma de lectura que se está desarrollando como Trabajo de Fin de Grado. Se eligió esta temática por dos motivos. En primer lugar, permite que el proyecto sea único y esté relacionado con el resto del trabajo del curso. En segundo lugar, un dashboard de escritorio encaja mejor como herramienta interna de la empresa que como aplicación para los lectores: es el panel desde el que el equipo de Nestalgia consulta el catálogo de libros, los autores y las cuentas registradas en la plataforma. Además, el panel de administración ya estaba planteado como una de las mejoras futuras del TFG.
 
-La temática se comunicó al profesor antes de comenzar los cambios y se dio el visto bueno.
-
 ### 1.2. Cambios visuales
 - **Nombre y logotipo:** se utilizan el nombre y el logotipo de Nestalgia.
 - **Descripción del encabezado:** bajo el nombre aparece "Panel de administración · Libros, autores y usuarios".
